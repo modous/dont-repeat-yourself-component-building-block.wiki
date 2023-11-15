@@ -14,7 +14,7 @@ Nadat ik klaar ben met mijn breakdown schets kan ik beginnen met het opstarten v
 
 
 
-# Schetsen
+# Ontwerpen
 
 Dit is mijn morphological chart:
 
