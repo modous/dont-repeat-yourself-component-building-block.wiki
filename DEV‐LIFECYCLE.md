@@ -7,14 +7,20 @@ Ik heb eerst even gekeken wat er allemaal gedaan moest worden voordat de opdrach
 <img width="1041" alt="image" src="https://github.com/modous/dont-repeat-yourself-component-building-block/assets/34092733/132815f6-03c3-42ed-b72e-fbef2455ef7d">
 
 
-Ik heb samen met mijn team even gekeken welke componenten wij allemaal konden gaan maken en heb zelf voor de Navigatie gekozen.
+Ik heb samen met mijn team gekeken welke componenten wij allemaal konden gaan maken en heb zelf voor de Navigatie gekozen. Ik moet hiervoor een morphological chart maken en daarna keuze maken uit de verschillende types in mijn chart. Hierna moet ik een breakdown schets maken voor mijn component. 
+
+Nadat ik klaar ben met mijn breakdown schets kan ik beginnen met het opstarten van een nieuw project in Sveltekit en kan ik mijn component gaan bouwen en schetsen. 
+
+
+
+
+# Schetsen
 
 Dit is mijn morphological chart:
 
 <img width="511" alt="image" src="https://github.com/modous/dont-repeat-yourself-component-building-block/assets/34092733/b9cbc24a-b2e6-4e7c-b2f0-b1a9bb422383">
 
-
-# Schetsen
+Hieronder kan je mijn Breakdown schets vinden:
 
 # Bouwen
 
