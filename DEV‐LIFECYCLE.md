@@ -33,6 +33,7 @@ Hieronder kan je mijn Breakdown schets vinden van de NAV-BAR:
 
 Ik ben begonnen met het installeren van Sveltekit en heb toen een components map aangemaakt met daarin een navigatie map en een bestand.
 Dat ziet er zo uit:
+
 <img width="251" alt="image" src="https://github.com/modous/dont-repeat-yourself-component-building-block/assets/34092733/c9be92ae-26d9-4bdd-8c65-19b6f9bce549">
 
 Daarna heb ik in de routes map de Navbar component geïmporteerd. en gelijk gebruikt zodat alle aanpassingen die ik maak in de component ik ook gelijk zie:
