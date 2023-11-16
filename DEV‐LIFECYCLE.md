@@ -16,10 +16,13 @@ Nadat ik klaar ben met mijn breakdown schets kan ik beginnen met het opstarten v
 
 # Ontwerpen
 
-Ik moest een morphological chart maken van mijn navigatie component. Ik heb uiteindelijk van de opties gekozen voor de logo links-boven 
+Ik moest een morphological chart maken van mijn navigatie component. Ik heb uiteindelijk van de opties gekozen voor de logo links-boven, een hamburger menu en een animatie waarbij de navigatie item groter wordt wanneer je er overheen hovered.
+
 Dit is mijn morphological chart van de Navigatie component:
 
 <img width="511" alt="image" src="https://github.com/modous/dont-repeat-yourself-component-building-block/assets/34092733/b9cbc24a-b2e6-4e7c-b2f0-b1a9bb422383">
+
+Ik moest ook een breakdown schets maken van mijn navigatie component. Ik heb hem zo getekend dat je de navigatie ziet zonder hamburger menu op een groot scherm maar ook met een hamburger menu op een klein scherm. De bedoeling is dat de hamburger menu verdwijnt nadat je scherm boven de 980 Pixels breed is.
 
 Hieronder kan je mijn Breakdown schets vinden van de NAV-BAR:
 
@@ -27,6 +30,57 @@ Hieronder kan je mijn Breakdown schets vinden van de NAV-BAR:
 
 
 # Bouwen
+
+Ik ben begonnen met het installeren van Sveltekit en heb toen een components map aangemaakt met daarin een navigatie map en een bestand.
+Dat ziet er zo uit:
+<img width="251" alt="image" src="https://github.com/modous/dont-repeat-yourself-component-building-block/assets/34092733/c9be92ae-26d9-4bdd-8c65-19b6f9bce549">
+
+Daarna heb ik in de routes map de Navbar component geïmporteerd. en gelijk gebruikt zodat alle aanpassingen die ik maak in de component ik ook gelijk zie:
+
+```js
+<script>
+    import Navbar from '$lib/components/NavigatieBar/navigatie.svelte';
+</script>
+
+<Navbar/>
+```
+
+Ook heb ik de global css map meegenomen van het vorige project zodat de huisstijl een beetje wordt meegenomen:
+
+<img width="975" alt="image" src="https://github.com/modous/dont-repeat-yourself-component-building-block/assets/34092733/6b887f1f-cb0c-492c-8889-04267bb5f811">
+
+Ik ben daarna begonnen aan het bouwen van mijn nav-bar. Ik heb de links toegevoegd en met een svg de hamburger menu laten zien. Deze toon ik wel en niet met een media query:
+
+```css
+@media (min-width: 970px) {
+        .nav-link{
+            display: block;
+        }
+        .Wensen{
+            display: block;
+        }
+        details{
+        display: none;
+        }
+	}
+```
+
+Ook heb ik de navigatie items geanimeerd, dat heb ik op deze manier gedaan:
+
+```css
+.nav-link:hover {
+		transform: scale(1.1);
+		transition-duration: 1s;
+	}
+```
+
+```css
+li:hover{
+        transform: scale(1.1);
+        transition-duration: 1s;
+        background-color: yellow;
+    }
+```
 
 # Integreren
 
