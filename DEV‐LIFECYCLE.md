@@ -100,6 +100,9 @@ Op accessibility heb ik een score van 100%:
 
 Ik heb daarna zelf ook de Component getest door middel van een User test en een Browser test. Ik heb de Browsers Safari en Chrome gebruikt om te testen beide werkten prima zonder problemen.
 
+<img width="1235" alt="image" src="https://github.com/modous/dont-repeat-yourself-component-building-block/assets/34092733/03d90af1-ac4d-40ef-a133-76555381dc0d">
+
+
 Ik heb mijn broertje als user gebruikt voor de user-test en heb alleen positieve reacties gekregen. Wel vond hij dat ik de navigatie items ook een gele achtergrond moest geven bij een hover zodat het duidelijker voor de gebruiker is waar je muis op zit. Dit heb ik toen toegepast.
 
 
