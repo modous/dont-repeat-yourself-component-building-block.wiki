@@ -16,7 +16,8 @@ Nadat ik klaar ben met mijn breakdown schets kan ik beginnen met het opstarten v
 
 # Ontwerpen
 
-Dit is mijn morphological chart:
+Ik moest een morphological chart maken van mijn navigatie component. Ik heb uiteindelijk van de opties gekozen voor de logo links-boven 
+Dit is mijn morphological chart van de Navigatie component:
 
 <img width="511" alt="image" src="https://github.com/modous/dont-repeat-yourself-component-building-block/assets/34092733/b9cbc24a-b2e6-4e7c-b2f0-b1a9bb422383">
 
