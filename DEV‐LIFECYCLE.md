@@ -83,6 +83,23 @@ li:hover{
     }
 ```
 
-# Integreren
 
 # Testen
+
+Ik heb eerst een test gedaan op performance en accessibility door middel van een Lighthouse test.
+
+Op performance heb ik 99% gescoord. Mijn LCP heeft 2Sec laadtijd nodig en dit komt doordat ik text compression aan moet zetten en ik blijkbaar ongebruikte javascript gebruik:
+
+<img width="372" alt="image" src="https://github.com/modous/dont-repeat-yourself-component-building-block/assets/34092733/2ff14b0a-fb89-4188-a22f-26621bf6aa3c">
+
+<img width="781" alt="image" src="https://github.com/modous/dont-repeat-yourself-component-building-block/assets/34092733/143aaac4-9beb-4341-8e3b-779eb3d381f7">
+
+Op accessibility heb ik een score van 100%:
+
+<img width="791" alt="image" src="https://github.com/modous/dont-repeat-yourself-component-building-block/assets/34092733/016407e9-709b-4ef7-b3ca-6eca8cdc5881">
+
+Ik heb daarna zelf ook de Component getest door middel van een User test en een Browser test. Ik heb de Browsers Safari en Chrome gebruikt om te testen beide werkten prima zonder problemen.
+
+Ik heb mijn broertje als user gebruikt voor de user-test en heb alleen positieve reacties gekregen. Wel vond hij dat ik de navigatie items ook een gele achtergrond moest geven bij een hover zodat het duidelijker voor de gebruiker is waar je muis op zit. Dit heb ik toen toegepast.
+
+
