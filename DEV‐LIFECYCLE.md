@@ -105,4 +105,6 @@ Ik heb daarna zelf ook de Component getest door middel van een User test en een 
 
 Ik heb mijn broertje als user gebruikt voor de user-test en heb alleen positieve reacties gekregen. Wel vond hij dat ik de navigatie items ook een gele achtergrond moest geven bij een hover zodat het duidelijker voor de gebruiker is waar je muis op zit. Dit heb ik toen toegepast.
 
+Ook is mijn code volledig responsive dit heb ik zelf getest op verschillende beeldbreedtes ik gebruik hiervoor media query's.
+
 
