@@ -17,6 +17,7 @@ Nadat ik klaar ben met mijn breakdown schets kan ik beginnen met het opstarten v
 # Ontwerpen
 
 Ik moest een morphological chart maken van mijn navigatie component. Ik heb uiteindelijk van de opties gekozen voor de logo links-boven, een hamburger menu en een animatie waarbij de navigatie item groter wordt wanneer je er overheen hovered.
+Sources:https://web.archive.org/web/20230323060714/http://www.welie.com/patterns/index.php
 
 Dit is mijn morphological chart van de Navigatie component:
 
