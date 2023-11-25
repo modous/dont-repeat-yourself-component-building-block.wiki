@@ -89,18 +89,22 @@ Ik heb mijn code gecheckt bij Koop en die zei dat ik mijn button met javascript 
 <img width="1350" alt="image" src="https://github.com/modous/dont-repeat-yourself-component-building-block/assets/34092733/39174942-3dbd-4e2b-a5af-be0d10dd6365">
 
 
-Dit is mijn navigatie nu met javascript:
+Ik gebruik nu een onClick met javascript. Als de onClick true is dan laat hij de navigatie zien en door op de button te klikken veranderd hij van true naar false.
+
+Mijn javascript ziet er nu zo uit voor de button:
 
 ```js
 <script>
    let mobileDropdownActive = true;
-//   let filterDropdownActive = true;
+
 
   function openMobileMenu() {
     mobileDropdownActive = !mobileDropdownActive;
   }
 </script>
 ```
+
+In mijn html heb ik een button toegevoegd met de onClick. Er zit nu een If functie om mijn navigatie heen zodat hij de navigatie wel en niet toont:
 
 ```html
 <ul>
