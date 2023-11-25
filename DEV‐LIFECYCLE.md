@@ -86,6 +86,54 @@ li:hover{
 
 Ik heb mijn code gecheckt bij Koop en die zei dat ik mijn button met javascript moest maken en dat mijn navigatie ook zou moeten werken zonder javascript. Dit ben ik gaan maken en testen en zoals je ziet doet mijn navigatie het ook zonder gebruik te maken van javascript:
 
+<img width="1350" alt="image" src="https://github.com/modous/dont-repeat-yourself-component-building-block/assets/34092733/39174942-3dbd-4e2b-a5af-be0d10dd6365">
+
+
+Dit is mijn navigatie nu met javascript:
+
+```js
+<script>
+   let mobileDropdownActive = true;
+//   let filterDropdownActive = true;
+
+  function openMobileMenu() {
+    mobileDropdownActive = !mobileDropdownActive;
+  }
+</script>
+```
+
+```html
+<ul>
+            <button class="Menu" on:click={openMobileMenu}>Menu</button>
+            {#if mobileDropdownActive}
+            <li>
+               <div> <a class="nav-link" href="/Berichten">Berichten</a></div>
+            </li>
+            <li>
+               <div> <a class="nav-link" href="/Activiteiten">Activiteiten</a></div>
+            </li>
+            <li>
+                <a class="nav-link" href="/Over Strandeiland">Over Strandeiland</a>
+            </li>
+            <li>
+                <a class="nav-link" href="/Planning">Planning</a>
+            </li>
+            <li>
+                <a class="nav-link" href="/Participatieteam">Participatieteam</a>
+            </li>
+            <li>
+                <a class="nav-link" href="/Personen">Personen</a>
+            </li>
+            <li>
+                <a class="nav-link" href="/Organisaties">Organisaties</a>
+            </li>
+            <li>
+                <a class="nav-link" href="/Wensen">Wensen</a>
+            </li>
+          {/if}
+        </ul>
+```
+
 
 
 # Testen
