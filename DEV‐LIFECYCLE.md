@@ -84,6 +84,9 @@ li:hover{
     }
 ```
 
+Ik heb mijn code gecheckt bij Koop en die zei dat ik mijn button met javascript moest maken en dat mijn navigatie ook zou moeten werken zonder javascript. Dit ben ik gaan maken en testen en zoals je ziet doet mijn navigatie het ook zonder gebruik te maken van javascript:
+
+
 
 # Testen
 
