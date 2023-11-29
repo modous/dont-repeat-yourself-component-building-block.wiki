@@ -30,6 +30,11 @@ Hieronder kan je mijn Breakdown schets vinden van de NAV-BAR:
 <img width="525" alt="image" src="https://github.com/modous/dont-repeat-yourself-component-building-block/assets/34092733/05bd02e4-f68e-4ba4-a3ba-5cc24931547f">
 
 
+Na een checkpoint te hebben gedaan bleek dat je in mijn schets geen progressive enhancement kon terugzien. Ik heb toen maar een nieuwe schets gemaakt waar dat wel zo is:
+
+<img width="509" alt="image" src="https://github.com/modous/dont-repeat-yourself-component-building-block/assets/34092733/ab21a46f-1ce0-4658-a18d-ddd3aaeef8c9">
+
+
 # Bouwen
 
 Ik ben begonnen met het installeren van Sveltekit en heb toen een components map aangemaakt met daarin een navigatie map en een bestand.
