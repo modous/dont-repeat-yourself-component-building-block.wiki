@@ -146,6 +146,10 @@ In mijn html heb ik een button toegevoegd met de onClick. Er zit nu een If funct
 Ook heb ik toegevoegd dat wanneer javascript uitstaat de text van de button veranderd naar "Menu:" zodat het duidelijker is dat het menu al open staat en je er niet op hoeft te klikken.
 
 ```html
+<button class="Menu" id="menuButton" on:click={openMobileMenu}>Menu:</button>
+```
+
+```html
 <script>
 				document.addEventListener('DOMContentLoaded', function () {
 					var menuButton = document.getElementById('menuButton');
