@@ -143,6 +143,21 @@ In mijn html heb ik een button toegevoegd met de onClick. Er zit nu een If funct
         </ul>
 ```
 
+Ook heb ik toegevoegd dat wanneer javascript uitstaat de text van de button veranderd naar "Menu:" zodat het duidelijker is dat het menu al open staat en je er niet op hoeft te klikken.
+
+```html
+<script>
+				document.addEventListener('DOMContentLoaded', function () {
+					var menuButton = document.getElementById('menuButton');
+					if (!menuButton) return; // Check if the button element exists
+
+					// Change the button text when JavaScript is enabled
+					menuButton.textContent = 'Menu';
+					menuButton.removeAttribute('on:click'); // Remove the click event handler
+					menuButton.setAttribute('disabled', 'true'); // Disable the button
+				});
+			</script>
+```
 
 
 # Testen
